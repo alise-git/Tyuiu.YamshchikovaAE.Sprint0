@@ -8,12 +8,12 @@ int main()
 {
     setlocale(LC_ALL, "Russian");
     cout << "Hello World!\n";
-    cout << "Введите ФИО";
-    string a;
-    cin >> a;
-    int v;
-    cin >> v;
-    cout << "Возраст = " << v;
+    cout << "Введите ФИО - ";
+    string a1;
+    cin >> a1;
+    int v1;
+    cin >> v1;
+    cout << "Возраст = " << v1;
     return 0;
 }
 
